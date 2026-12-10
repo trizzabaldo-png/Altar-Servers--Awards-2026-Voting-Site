@@ -7,16 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" /
-    <script>
-  window.__FIREBASE_CONFIG__ = {
-    apiKey: "AIzaSyCNPcBqb5KSUkTyvlK9zkRBPwvmWeZx4xs",
-    authDomain: "altar-servers-awards-2026.firebaseapp.com",
-    projectId: "altar-servers-awards-2026",
-    storageBucket: "altar-servers-awards-2026.firebasestorage.app",
-    messagingSenderId: "197856274889",
-    appId: "1:197856274889:web:9c70e6e746fc12f242e018"
-  };
-</script>
+    
   <style>
     /* =====================================================================
        SELF-CONTAINED LITURGICAL CHRISTMAS DESIGN SYSTEM
@@ -2946,10 +2937,17 @@
       setStatusBadge(false, "Local & Session Ready");
 
       try {
-        const rawConfig = typeof __firebase_config !== "undefined" ? __firebase_config : null;
-        if (!rawConfig) return;
+              const firebaseConfig = {
+          apiKey: "AIzaSyCNPcBqb5KSUkTyvlK9zkRBPwvmWeZx4xs",
+          authDomain: "altar-servers-awards-2026.firebaseapp.com",
+          projectId: "altar-servers-awards-2026",
+          storageBucket: "altar-servers-awards-2026.firebasestorage.app",
+          messagingSenderId: "197856274889",
+          appId: "1:197856274889:web:9c70e6e746fc12f242e018"
+        };
 
-        const firebaseConfig = JSON.parse(rawConfig);
+
+        
         const app = initializeApp(firebaseConfig);
         auth = getAuth(app);
         db = getFirestore(app);
