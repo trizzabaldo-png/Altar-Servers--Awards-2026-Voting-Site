@@ -1029,10 +1029,10 @@
         </div>
         <h2 class="font-display" style="margin:0 0 6px;font-size:20px;font-weight:800;color:var(--crimson-900);">Admin &amp; Results Gate</h2>
         <p class="card-subtext" style="margin-bottom:16px;">
-          Enter Admin PIN (default <strong>2026</strong>) to manage categories, roster &amp; portraits, voter turnout, PIN settings, and live results.
+          Enter Admin PIN to manage categories, roster &amp; portraits, voter turnout, PIN settings, and live results.
         </p>
         <div class="stack-md">
-          <input type="password" id="admin-pin-input" maxlength="12" placeholder="Enter PIN (Default: 2026)" class="form-input" style="text-align:center;letter-spacing:0.2em;font-weight:800;font-size:16px;" />
+          <input type="password" id="admin-pin-input" maxlength="12" placeholder="Enter PIN". class="form-input" style="text-align:center;letter-spacing:0.2em;font-weight:800;font-size:16px;" />
           <button id="unlock-admin-btn" type="button" class="btn-crimson" style="width:100%;">Unlock Dashboard</button>
         </div>
       </div>
@@ -1222,7 +1222,7 @@
     const DEFAULT_MINISTRY_NAME = "Diocese of Marbel • Saint Francis Xavier Parish";
     const DEFAULT_EVENT_TITLE = "Ministry of Altar Servers — Christmas Party & Awards 2026";
     const DEFAULT_EVENT_SUBTITLE = "Malapatan, Sarangani Province • Cast your official ballot to honor our brothers and sisters at the altar this year!";
-    const DEFAULT_PIN = "2026";
+    const DEFAULT_PIN = "071796";
 
     const OFFICIAL_ROSTER_NAMES = [
       "ABASTER, JAY CYRUS, M.",
@@ -1407,7 +1407,7 @@
       ministryName: DEFAULT_MINISTRY_NAME,
       eventTitle: DEFAULT_EVENT_TITLE,
       eventSubtitle: DEFAULT_EVENT_SUBTITLE,
-      adminPin: DEFAULT_PIN,
+          adminPin: "071796",
       roster: DEFAULT_ROSTER.map((r) => ({ ...r })),
       categories: DEFAULT_CATEGORIES.map((c) => ({ ...c, nominees: [] }))
     };
