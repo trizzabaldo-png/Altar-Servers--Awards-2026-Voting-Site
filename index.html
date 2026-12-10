@@ -6,8 +6,8 @@
   <title>Ministry of Altar Servers — Christmas Party &amp; Awards 2026</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" /
-    <style>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
     /* =====================================================================
        SELF-CONTAINED LITURGICAL CHRISTMAS DESIGN SYSTEM
        Lightweight styling using crimson (#8B1E24), warm gold (#C89D3C),
@@ -1407,7 +1407,7 @@
       ministryName: DEFAULT_MINISTRY_NAME,
       eventTitle: DEFAULT_EVENT_TITLE,
       eventSubtitle: DEFAULT_EVENT_SUBTITLE,
-          adminPin: "071796",
+      adminPin: 071796,
       roster: DEFAULT_ROSTER.map((r) => ({ ...r })),
       categories: DEFAULT_CATEGORIES.map((c) => ({ ...c, nominees: [] }))
     };
@@ -2936,7 +2936,7 @@
       setStatusBadge(false, "Local & Session Ready");
 
       try {
-              const firebaseConfig = {
+                const firebaseConfig = {
           apiKey: "AIzaSyCNPcBqb5KSUkTyvlK9zkRBPwvmWeZx4xs",
           authDomain: "altar-servers-awards-2026.firebaseapp.com",
           projectId: "altar-servers-awards-2026",
@@ -2944,10 +2944,7 @@
           messagingSenderId: "197856274889",
           appId: "1:197856274889:web:9c70e6e746fc12f242e018"
         };
-
-
-        
-        const app = initializeApp(firebaseConfig);
+      const app = initializeApp(firebaseConfig);
         auth = getAuth(app);
         db = getFirestore(app);
 
